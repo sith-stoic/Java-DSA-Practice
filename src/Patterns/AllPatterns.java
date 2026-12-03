@@ -116,6 +116,32 @@ public class AllPatterns {
         }
     }
 
+    public static void pattern12(int n) {
+
+        for (int i = 0; i < n; i++) {
+
+            // Left increasing numbers
+            for (int j = 1; j <= i + 1; j++) {
+                System.out.print(j);
+            }
+
+            // Middle spaces
+            for (int j = 0; j < 2 * (n - i - 1) + 1; j++) {
+                System.out.print(" ");
+            }
+
+            // Right decreasing numbers
+            for (int j = i + 1; j >= 1; j--) {
+                System.out.print(j);
+            }
+
+            System.out.println();
+        }
+    }
+
+
+
+
 
 
     public static void main(String[] args) {
@@ -138,9 +164,9 @@ public class AllPatterns {
             //pattern8(n);
             //pattern9(n);
             //pattern10(n);
-            pattern11(n);
+            //pattern11(n);
+            pattern12(n);
         }
-
         sc.close();
     }
 }
