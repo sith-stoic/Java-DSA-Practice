@@ -183,6 +183,20 @@ public class AllPatterns {
     }
 
 
+    public static void pattern16(int n) {
+
+        for (int i = 0; i < n; i++) {
+
+            for (int j = 0; j <= i; j++) {
+                System.out.print((char)('A' + i) + " ");
+            }
+
+            System.out.println();
+        }
+    }
+
+
+
 
 
 
@@ -214,7 +228,8 @@ public class AllPatterns {
             //pattern12(n);
             //pattern13(n);
             //pattern14(n);
-            pattern15(n);
+            //pattern15(n);
+            pattern16(n);
         }
         sc.close();
     }
