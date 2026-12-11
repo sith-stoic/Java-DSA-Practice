@@ -226,6 +226,18 @@ public class AllPatterns {
             System.out.println();
         }
     }
+    public static void pattern19(int n){
+        int half = n / 2;
+
+        for (int i = 0; i < n; i++) {
+            int row = (i < half) ? i : n - 1 - i;   // bottom half mirrors the top half
+
+            int stars  = half - row;   // stars on EACH side
+            int spaces = 2 * row;      // gap in the middle
+
+            System.out.println("*".repeat(stars) + " ".repeat(spaces) + "*".repeat(stars));
+        }
+    }
 
 
 
@@ -265,7 +277,8 @@ public class AllPatterns {
             //pattern15(n);
             //pattern16(n);
             //pattern17(n);
-            pattern18(n);
+            //pattern18(n);
+            pattern19(n);
         }
         sc.close();
     }
