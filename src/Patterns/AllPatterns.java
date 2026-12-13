@@ -284,6 +284,28 @@ public class AllPatterns {
         }
     }
 
+    public static void pattern21(int n) {
+
+        for (int i = 0; i < n; i++) {
+
+            for (int j = 0; j < n; j++) {
+
+                if (i == 0 || i == n - 1 ||
+                        j == 0 || j == n - 1) {
+
+                    System.out.print("* ");
+                }
+                else {
+                    System.out.print("  ");
+                }
+            }
+
+            System.out.println();
+        }
+    }
+
+
+
 
 
 
@@ -325,7 +347,8 @@ public class AllPatterns {
             //pattern17(n);
             //pattern18(n);
             //pattern19(n);
-            pattern20(n);
+            //pattern20(n);
+            pattern21(n);
         }
         sc.close();
     }
