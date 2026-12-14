@@ -284,6 +284,7 @@ public class AllPatterns {
         }
     }
 
+
     public static void pattern21(int n) {
 
         for (int i = 0; i < n; i++) {
@@ -303,6 +304,32 @@ public class AllPatterns {
             System.out.println();
         }
     }
+
+    public static void pattern22(int n) {
+
+        int size = 2 * n - 1;
+
+        for (int i = 0; i < size; i++) {
+
+            for (int j = 0; j < size; j++) {
+
+                int top = i;
+                int left = j;
+                int bottom = size - 1 - i;
+                int right = size - 1 - j;
+
+                int min = Math.min(
+                        Math.min(top, bottom),
+                        Math.min(left, right)
+                );
+
+                System.out.print((n - min) + " ");
+            }
+
+            System.out.println();
+        }
+    }
+
 
 
 
@@ -348,7 +375,8 @@ public class AllPatterns {
             //pattern18(n);
             //pattern19(n);
             //pattern20(n);
-            pattern21(n);
+            //pattern21(n);
+            pattern22(n);
         }
         sc.close();
     }
