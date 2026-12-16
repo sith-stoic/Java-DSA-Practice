@@ -30,6 +30,7 @@ public class countDigit2 {
         int ans = countOddDigit(n);
 
         System.out.print(ans);
+        System.out.print(ans);//
 
         sc.close();
     }
