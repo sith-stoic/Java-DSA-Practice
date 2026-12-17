@@ -32,6 +32,8 @@ public class countDigit2 {
         System.out.print(ans);
         System.out.print(ans);//
 
+        //sc.close();
+
         sc.close();
     }
 }
