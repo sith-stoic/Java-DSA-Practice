@@ -47,6 +47,7 @@ public class countDigit2 {
         //sc.close();
         //sc.close();
         //sc.close();
+        //sc.close();
 
         sc.close();
     }
